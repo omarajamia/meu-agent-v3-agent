@@ -7,3 +7,10 @@ runtime_sessions/
 .streamlit/secrets.toml
 runtime_sessions/
 __pycache__/
+
+.env
+.venv/
+runtime_sessions/
+__pycache__/
+*.pyc
+.DS_Store
